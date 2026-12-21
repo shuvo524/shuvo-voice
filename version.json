@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "2.1",
-  "apkUrl": "https://github.com/shuvo524/shuvo-voice/releases/download/v2.1/ShuvoVoice.apk",
-  "notes": "নতুন নাম: Voice Changer! App-এর ভেতরে Developer: Shuvo button যোগ হয়েছে — চাপলেই developer-এর website খুলবে।",
-  "sizeBytes": 452395
+  "versionCode": 5,
+  "versionName": "2.2",
+  "apkUrl": "https://github.com/shuvo524/shuvo-voice/releases/download/v2.2/ShuvoVoice.apk",
+  "notes": "🧬 AI Clone Voice + 👧 মেয়ে গলা: নিজের free API key (ElevenLabs/Cartesia) যোগ করে realistic voice, কথা বলে মেয়ে গলায় বদলানো, bubble countdown, নতুন chat phrase আর sound effect, অনেক bug fix। Clone voice-এ internet লাগবে।",
+  "sizeBytes": 481067
 }
