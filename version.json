@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "3.6",
-  "apkUrl": "https://github.com/shuvo524/shuvo-voice/releases/download/v3.6/ShuvoVoice.apk",
-  "notes": "v3.6: Bubble ekhon choto (compact) — nijer local sound age, Effect button chaple effect. App sohoj: Home-e sudhu main kaj, baki sob Settings/tab-e (kono feature bad jayni). A-to-Z bug fix.",
+  "versionCode": 13,
+  "versionName": "3.7",
+  "apkUrl": "https://github.com/shuvo524/shuvo-voice/releases/download/v3.7/ShuvoVoice.apk",
+  "notes": "v3.7: Bubble-e 'amar sound' label ekhon English 'My Sounds' — bujhte sohoj. Baki sob v3.6-er motoi.",
   "sizeBytes": 756410
 }
