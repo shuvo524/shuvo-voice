@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "3.5",
-  "apkUrl": "https://github.com/shuvo524/shuvo-voice/releases/download/v3.5/ShuvoVoice.apk",
-  "notes": "v3.5: Sound bajano jay na fix (sob format auto-convert), effect quality overhaul, sudhu best premium preset, real CC0 funny sound, sohoj 3-action home screen.",
+  "versionCode": 12,
+  "versionName": "3.6",
+  "apkUrl": "https://github.com/shuvo524/shuvo-voice/releases/download/v3.6/ShuvoVoice.apk",
+  "notes": "v3.6: Bubble ekhon choto (compact) — nijer local sound age, Effect button chaple effect. App sohoj: Home-e sudhu main kaj, baki sob Settings/tab-e (kono feature bad jayni). A-to-Z bug fix.",
   "sizeBytes": 756410
 }
