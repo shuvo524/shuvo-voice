@@ -204,6 +204,64 @@ footer .dev-btn{margin:0 0 16px}
   padding:13px 22px;border-radius:999px;background:linear-gradient(92deg,#ff2e9a,#8a00f5);box-shadow:0 12px 28px rgba(220,0,190,.5)}
 .reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
 .reveal.in{opacity:1;transform:none}
+
+/* v3.5 mobile responsive fix: small screens (320-400px) */
+html,body{overflow-x:clip;max-width:100%}
+img{max-width:100%}
+.topbar{min-width:0}
+.brand{min-width:0}
+.top-dl{flex:none;white-space:nowrap}
+.badge span{text-align:center;max-width:100%;line-height:1.5}
+.dl .t{min-width:0}
+.sticky{bottom:calc(12px + env(safe-area-inset-bottom))}
+.sticky .sb{min-width:0}
+.sticky .sb b,.sticky .sb span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sticky a{flex:none;white-space:nowrap}
+@media(max-width:430px){
+  .wrap{padding:0 14px}
+  .topbar{gap:8px}
+  .topbar img{width:44px;height:44px;border-radius:13px}
+  .brand b{font-size:clamp(18px,5.6vw,23px)}
+  .brand span{letter-spacing:3px;font-size:9.5px}
+  .top-dl{font-size:13px;padding:10px 13px}
+  .badge span{font-size:12.5px;padding:8px 14px}
+  .stage{height:clamp(300px,92vw,352px)}
+  .mascot img{width:min(238px,60vw);height:auto;aspect-ratio:1}
+  .ring{width:min(270px,74vw)}
+  .chip{width:76px;padding:9px 4px 7px}
+  .chip .e{font-size:30px}
+  .chip.c1{left:0}.chip.c2{right:0}.chip.c3{left:0}.chip.c4{right:0}
+  .panel{padding:26px 16px 20px}
+  h1 .dark,h1 .grad{font-size:clamp(34px,11.5vw,47px)}
+  h1 .line3{font-size:clamp(23px,7.5vw,30px)}
+  .sub{font-size:15px}
+  .dl{gap:10px;padding:9px 10px 9px 9px}
+  .dl .and{width:50px;height:50px;font-size:25px}
+  .dl .t{font-size:clamp(18px,5.8vw,24px)}
+  .dl .free{font-size:13px;padding:8px 12px}
+  h2{font-size:clamp(26px,8.5vw,33px)}
+  .grid{gap:10px}
+  .card{padding:16px 13px 14px}
+  .card h3{font-size:15px}
+  .card p{font-size:12.5px}
+  .steps{padding:22px 16px}
+  details{padding:16px}
+  .final{padding:30px 16px 24px}
+  .sticky{gap:8px;padding:8px 8px 8px 10px}
+  .sticky img{width:38px;height:38px}
+  .sticky .sb b{font-size:14px}
+  .sticky a{font-size:14px;padding:12px 16px}
+  .dev-btn{max-width:100%;text-align:center}
+}
+@media(max-width:340px){
+  .grid{grid-template-columns:1fr}
+  .topbar img{width:38px;height:38px}
+  .brand b{font-size:16px}
+  .brand span{display:none}
+  .top-dl{font-size:12px;padding:9px 10px}
+  .chip{width:68px}
+  .stat b{font-size:12.5px}
+}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 </style>
 </head>
@@ -215,7 +273,7 @@ footer .dev-btn{margin:0 0 16px}
     <a class="top-dl" href="https://github.com/shuvo524/shuvo-voice/releases/latest/download/ShuvoVoice.apk">⬇ Download</a>
   </header>
 
-  <div class="badge"><span>✨ নতুন v2.2 &nbsp;•&nbsp; সম্পূর্ণ Free &nbsp;•&nbsp; Login লাগবে না</span></div>
+  <div class="badge"><span>✨ নতুন v3.5 &nbsp;•&nbsp; সম্পূর্ণ Free &nbsp;•&nbsp; Login লাগবে না</span></div>
 
   <div class="stage">
     <span class="note" style="left:16%;top:6px;font-size:44px;color:#ff8fe0">♪</span>
@@ -251,7 +309,7 @@ footer .dev-btn{margin:0 0 16px}
   <a class="dl" href="https://github.com/shuvo524/shuvo-voice/releases/latest/download/ShuvoVoice.apk">
     <span class="and">🤖</span><span class="t">Download APK</span><span class="free">FREE</span>
   </a>
-  <p class="meta">v2.2 <i>•</i> মাত্র 0.48 MB <i>•</i> Android 8.0+ <i>•</i> Login লাগবে না</p>
+  <p class="meta">v3.5 <i>•</i> মাত্র 0.74 MB <i>•</i> Android 8.0+ <i>•</i> Login লাগবে না</p>
 
   <section class="reveal">
     <p class="sec-tag">APP PREVIEW</p>
@@ -303,7 +361,7 @@ footer .dev-btn{margin:0 0 16px}
     <p class="sec-tag">HOW TO INSTALL</p>
     <h2>মাত্র <span class="grad">3 ধাপে</span> শুরু!</h2>
     <div class="steps">
-      <div class="step"><div class="n">1</div><div><h3>Download করো</h3><p>ওপরের Download APK button-এ চাপ দাও। মাত্র 0.48 MB — চোখের পলকে নেমে যাবে।</p></div></div>
+      <div class="step"><div class="n">1</div><div><h3>Download করো</h3><p>ওপরের Download APK button-এ চাপ দাও। মাত্র 0.74 MB — চোখের পলকে নেমে যাবে।</p></div></div>
       <div class="step"><div class="n">2</div><div><h3>Install করো</h3><p>Download হওয়া file-টা খুলে Install চাপো। Android permission চাইলে Allow করে দাও — একবারই লাগবে।</p></div></div>
       <div class="step"><div class="n">3</div><div><h3>মজা শুরু!</h3><p>App খুলে পছন্দের preset বেছে কথা বলো, অথবা bubble চালু করে game/call-এ বাজাও।</p></div></div>
     </div>
@@ -314,7 +372,7 @@ footer .dev-btn{margin:0 0 16px}
     <h2>সাধারণ <span class="grad">প্রশ্ন</span></h2>
     <details><summary>App-টা কি সত্যিই free?</summary><p>হ্যাঁ, app সম্পূর্ণ free, login/coupon লাগবে না। মূল feature offline চলে। শুধু AI Clone Voice-এর জন্য নিজের Cartesia / ElevenLabs free account-এর API key আর internet লাগবে; free quota শেষ হলে provider-এর limit অনুযায়ী অপেক্ষা করতে হবে।</p></details>
     <details><summary>Game/call-এ অন্যরা কীভাবে শুনবে?</summary><p>বদলানো গলা আর sound ফোনের speaker-এ বাজে, আর game বা call-এর mic সেটাই ধরে নেয় — তাই প্রায় সব ফোনেই কাজ করে। ভালো ফল পেতে speaker volume বাড়িয়ে রাখো।</p></details>
-    <details><summary>কোন Android version লাগবে?</summary><p>Android 8.0 বা তার ওপরের যেকোনো ফোনে চলবে। App-এর size মাত্র 0.48 MB।</p></details>
+    <details><summary>কোন Android version লাগবে?</summary><p>Android 8.0 বা তার ওপরের যেকোনো ফোনে চলবে। App-এর size মাত্র 0.74 MB।</p></details>
     <details><summary>নতুন version এলে কীভাবে update করবো?</summary><p>App খুললেই নতুন version-এর খবর পেয়ে যাবে, আর app-এর ভেতর থেকেই এক tap-এ update হয়ে যাবে।</p></details>
   </section>
 
@@ -325,19 +383,19 @@ footer .dev-btn{margin:0 0 16px}
     <a class="dl" href="https://github.com/shuvo524/shuvo-voice/releases/latest/download/ShuvoVoice.apk">
       <span class="and">🤖</span><span class="t">Download APK</span><span class="free">FREE</span>
     </a>
-    <p class="meta" style="color:#6a4aa8;text-shadow:none">v2.2 • 0.48 MB • Android 8.0+</p>
+    <p class="meta" style="color:#6a4aa8;text-shadow:none">v3.5 • 0.74 MB • Android 8.0+</p>
     <a class="dev-btn" href="http://shuvo-das.bro.bd/" target="_blank" rel="noopener">👨‍💻 Developer: Shuvo ↗</a>
   </div>
 
   <footer>
     <a class="dev-btn" href="http://shuvo-das.bro.bd/" target="_blank" rel="noopener">👨‍💻 Developer: Shuvo ↗</a><br>
-    <a href="https://github.com/shuvo524/shuvo-voice">GitHub-এ দেখো</a> • Voice Changer v2.2
+    <a href="https://github.com/shuvo524/shuvo-voice">GitHub-এ দেখো</a> • Voice Changer v3.5
   </footer>
 </div>
 
 <div class="sticky" id="sticky">
   <img src="logo.png" alt="">
-  <div class="sb"><b>Voice Changer</b><span>v2.2 • Free • 0.48 MB</span></div>
+  <div class="sb"><b>Voice Changer</b><span>v3.5 • Free • 0.74 MB</span></div>
   <a href="https://github.com/shuvo524/shuvo-voice/releases/latest/download/ShuvoVoice.apk">⬇ Download</a>
 </div>
 
