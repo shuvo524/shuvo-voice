@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shuvo Voice — মজার Voice Prank App | Free Download</title>
+<meta name="description" content="Shuvo Voice — Free Fire, Messenger, WhatsApp আর imo-র জন্য মজার voice prank app। Real-time voice changer, Voice Lab, soundboard, floating bubble। সম্পূর্ণ ফ্রি, login ছাড়াই।">
+<link rel="icon" type="image/png" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Poppins:wght@600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --pink:#ff2e9a; --purple:#7b2ff7; --blue:#00c6ff; --teal:#00f5c8;
+  --bg:#0a0618; --card:rgba(255,255,255,.06); --border:rgba(255,255,255,.12);
+  --text:#f5f2ff; --muted:#b9b3d6;
+  --grad:linear-gradient(120deg,var(--pink),var(--purple) 50%,var(--blue));
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Hind Siliguri','Noto Sans Bengali',system-ui,sans-serif;background:var(--bg);color:var(--text);overflow-x:hidden;line-height:1.65}
+.en{font-family:'Poppins','Hind Siliguri',sans-serif}
+/* ---------- aurora background ---------- */
+.aurora{position:fixed;inset:0;z-index:-2;overflow:hidden;background:radial-gradient(1200px 800px at 80% -10%,#2a0a4a 0%,transparent 60%),radial-gradient(1000px 700px at -10% 30%,#0a1e4a 0%,transparent 60%),var(--bg)}
+.blob{position:absolute;border-radius:50%;filter:blur(90px);opacity:.55;will-change:transform}
+.blob.pink{width:520px;height:520px;background:var(--pink);top:-160px;left:-120px;animation:drift1 16s ease-in-out infinite alternate}
+.blob.purple{width:600px;height:600px;background:var(--purple);top:20%;right:-220px;animation:drift2 20s ease-in-out infinite alternate}
+.blob.blue{width:480px;height:480px;background:var(--blue);bottom:-200px;left:25%;animation:drift1 22s ease-in-out infinite alternate-reverse}
+@keyframes drift1{from{transform:translate(0,0) scale(1)}to{transform:translate(120px,80px) scale(1.15)}}
+@keyframes drift2{from{transform:translate(0,0) scale(1.1)}to{transform:translate(-140px,120px) scale(.95)}}
+.grain{position:fixed;inset:0;z-index:-1;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)' opacity='.6'/%3E%3C/svg%3E")}
+/* ---------- navbar ---------- */
+nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:12px 5vw;background:rgba(10,6,24,.55);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-bottom:1px solid var(--border)}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.15rem}
+.brand img{width:38px;height:38px;border-radius:11px;box-shadow:0 4px 18px rgba(255,46,154,.5)}
+.brand .grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.nav-links{display:flex;gap:26px;align-items:center}
+.nav-links a{color:var(--muted);text-decoration:none;font-weight:600;font-size:.95rem;transition:color .25s}
+.nav-links a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--grad);color:#fff;text-decoration:none;font-weight:700;border-radius:999px;padding:13px 30px;box-shadow:0 10px 34px rgba(255,46,154,.45),0 4px 14px rgba(0,198,255,.35);transition:transform .25s,box-shadow .25s;border:none;cursor:pointer;font-family:inherit}
+.btn:hover{transform:translateY(-3px) scale(1.02);box-shadow:0 18px 44px rgba(255,46,154,.6),0 8px 20px rgba(0,198,255,.45)}
+.btn.small{padding:9px 22px;font-size:.92rem}
+.btn.big{padding:18px 44px;font-size:1.18rem}
+@media(max-width:640px){.nav-links a:not(.btn){display:none}}
+/* ---------- hero ---------- */
+.hero{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:130px 5vw 70px;position:relative}
+.logo-wrap{position:relative;width:min(220px,52vw);aspect-ratio:1;margin-bottom:30px;animation:floaty 5s ease-in-out infinite}
+.logo-wrap img{width:100%;height:100%;border-radius:26%;box-shadow:0 30px 80px rgba(123,47,247,.55),0 12px 34px rgba(255,46,154,.45);display:block}
+.logo-wrap::before{content:'';position:absolute;inset:-22%;background:radial-gradient(circle,rgba(255,46,154,.45),rgba(0,198,255,.25) 55%,transparent 72%);filter:blur(26px);z-index:-1;animation:pulse 3.4s ease-in-out infinite}
+@keyframes floaty{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-16px) rotate(1.2deg)}}
+@keyframes pulse{0%,100%{opacity:.65;transform:scale(1)}50%{opacity:1;transform:scale(1.1)}}
+.badge{display:inline-flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--border);border-radius:999px;padding:7px 18px;font-size:.9rem;font-weight:600;color:var(--muted);backdrop-filter:blur(10px);margin-bottom:22px}
+.badge .dot{width:8px;height:8px;border-radius:50%;background:var(--teal);box-shadow:0 0 12px var(--teal);animation:pulse 1.8s infinite}
+h1{font-size:clamp(2.6rem,9vw,5.2rem);font-weight:900;line-height:1.08;letter-spacing:-.5px}
+h1 .grad{background:linear-gradient(110deg,var(--pink),#c86bff 40%,var(--blue) 80%,var(--teal));background-size:220% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 5s linear infinite}
+@keyframes shine{to{background-position:220% center}}
+.tagline{font-size:clamp(1.05rem,3.4vw,1.35rem);color:var(--muted);max-width:640px;margin:20px auto 34px}
+.tagline b{color:#fff}
+.wave{display:flex;align-items:center;gap:5px;height:52px;margin:6px 0 34px}
+.wave span{width:6px;border-radius:99px;background:var(--grad);animation:bars 1.15s ease-in-out infinite}
+@keyframes bars{0%,100%{height:14%}50%{height:100%}}
+.hero-note{margin-top:18px;color:var(--muted);font-size:.95rem}
+.hero-note b{color:var(--teal)}
+/* ---------- stats strip ---------- */
+.stats{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;padding:0 5vw 10px;max-width:1060px;margin:0 auto}
+.stat{flex:1 1 150px;background:var(--card);border:1px solid var(--border);border-radius:20px;padding:22px 14px;text-align:center;backdrop-filter:blur(14px)}
+.stat .num{font-size:1.9rem;font-weight:800;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;line-height:1.15}
+.stat .lbl{color:var(--muted);font-size:.92rem;font-weight:600}
+/* ---------- sections ---------- */
+section{scroll-margin-top:70px;padding:96px 5vw;max-width:1160px;margin:0 auto}
+.sec-tag{text-align:center;color:var(--pink);font-weight:700;letter-spacing:2.5px;text-transform:uppercase;font-size:.82rem}
+h2{font-size:clamp(1.9rem,6vw,3rem);font-weight:800;text-align:center;line-height:1.2;margin:10px 0 14px}
+h2 .grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sec-sub{text-align:center;color:var(--muted);max-width:620px;margin:0 auto 52px;font-size:1.05rem}
+/* reveal */
+.js .reveal{opacity:0;transform:translateY(36px);transition:opacity .8s cubic-bezier(.2,.7,.3,1),transform .8s cubic-bezier(.2,.7,.3,1)}
+.js .reveal.in{opacity:1;transform:none}
+/* ---------- features ---------- */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:26px;padding:32px 26px;backdrop-filter:blur(16px);transition:transform .35s,border-color .35s,box-shadow .35s;position:relative;overflow:hidden}
+.card::before{content:'';position:absolute;inset:0;background:radial-gradient(420px 220px at var(--mx,50%) var(--my,0%),rgba(255,46,154,.16),transparent 65%);opacity:0;transition:opacity .35s;pointer-events:none}
+.card:hover{transform:translateY(-8px);border-color:rgba(255,46,154,.45);box-shadow:0 24px 50px rgba(0,0,0,.45)}
+.card:hover::before{opacity:1}
+.icon{width:60px;height:60px;border-radius:18px;display:grid;place-items:center;font-size:1.7rem;background:var(--grad);box-shadow:0 10px 26px rgba(123,47,247,.5);margin-bottom:18px}
+.card h3{font-size:1.22rem;font-weight:700;margin-bottom:8px}
+.card p{color:var(--muted);font-size:.98rem}
+/* ---------- phone showcase ---------- */
+.phones{display:flex;gap:34px;justify-content:center;flex-wrap:wrap;perspective:1200px}
+.phone{width:min(272px,80vw);aspect-ratio:9/19;background:#12082b;border:1px solid rgba(255,255,255,.2);border-radius:44px;padding:13px;box-shadow:0 40px 90px rgba(0,0,0,.6),0 0 0 6px rgba(255,255,255,.03),0 24px 60px rgba(123,47,247,.35);transition:transform .5s}
+.phone:hover{transform:rotateY(-7deg) rotateX(3deg) translateY(-10px)}
+.screen{height:100%;border-radius:34px;overflow:hidden;background:linear-gradient(170deg,#2b0a4e,#140733 55%,#062a4a);padding:22px 17px;display:flex;flex-direction:column;position:relative}
+.screen::after{content:'';position:absolute;top:9px;left:50%;transform:translateX(-50%);width:86px;height:21px;background:#000;border-radius:99px}
+.scr-head{display:flex;align-items:center;gap:9px;margin:24px 0 16px}
+.scr-head img{width:34px;height:34px;border-radius:10px}
+.scr-head b{font-size:.98rem}
+.scr-head small{display:block;color:var(--muted);font-size:.72rem;line-height:1.2}
+.chip-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.chip{background:rgba(255,255,255,.08);border:1px solid var(--border);border-radius:16px;padding:13px 11px;font-size:.82rem;font-weight:700}
+.chip small{display:block;color:var(--muted);font-weight:500;font-size:.7rem}
+.mic-btn{width:104px;height:104px;border-radius:50%;margin:22px auto 10px;background:var(--grad);display:grid;place-items:center;font-size:2.5rem;box-shadow:0 0 0 14px rgba(255,46,154,.16),0 0 46px rgba(255,46,154,.65);animation:pulse 2.4s ease-in-out infinite}
+.fx-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:14px}
+.fx{background:rgba(255,255,255,.08);border:1px solid var(--border);border-radius:14px;padding:11px 4px;text-align:center;font-size:.76rem;font-weight:700}
+.fx.on{background:var(--grad);border-color:transparent;box-shadow:0 8px 20px rgba(255,46,154,.5)}
+.mini-wave{display:flex;align-items:center;justify-content:center;gap:4px;height:38px;margin-top:auto}
+.mini-wave span{width:5px;border-radius:99px;background:linear-gradient(180deg,var(--pink),var(--blue));animation:bars 1s ease-in-out infinite}
+.audio-row{display:flex;align-items:center;gap:11px;background:rgba(255,255,255,.08);border:1px solid var(--border);border-radius:16px;padding:12px;margin-bottom:10px}
+.play{width:38px;height:38px;flex:none;border-radius:50%;background:var(--grad);display:grid;place-items:center;font-size:.85rem}
+.audio-row b{font-size:.86rem;display:block;line-height:1.25}
+.audio-row small{color:var(--muted);font-size:.72rem}
+.phone-cap{text-align:center;margin-top:20px;font-weight:700;color:var(--muted)}
+/* ---------- steps ---------- */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;counter-reset:step}
+.step{background:var(--card);border:1px solid var(--border);border-radius:26px;padding:34px 26px;text-align:center;backdrop-filter:blur(14px);transition:transform .35s}
+.step:hover{transform:translateY(-8px)}
+.step .n{width:58px;height:58px;margin:0 auto 16px;border-radius:50%;background:var(--grad);display:grid;place-items:center;font-size:1.45rem;font-weight:800;box-shadow:0 12px 28px rgba(255,46,154,.5)}
+.step h3{margin-bottom:8px;font-size:1.15rem}
+.step p{color:var(--muted);font-size:.97rem}
+/* ---------- update banner ---------- */
+.update-banner{background:linear-gradient(120deg,rgba(255,46,154,.18),rgba(123,47,247,.18),rgba(0,198,255,.18));border:1px solid rgba(255,46,154,.4);border-radius:30px;padding:48px 6vw;text-align:center;backdrop-filter:blur(16px)}
+.update-banner h2{margin-top:0}
+.update-banner p{color:var(--muted);max-width:640px;margin:0 auto;font-size:1.05rem}
+.update-banner b{color:#fff}
+/* ---------- FAQ ---------- */
+.faq{max-width:820px;margin:0 auto}
+details{background:var(--card);border:1px solid var(--border);border-radius:20px;margin-bottom:14px;backdrop-filter:blur(12px);overflow:hidden}
+summary{cursor:pointer;padding:20px 24px;font-weight:700;font-size:1.05rem;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:'+';font-size:1.5rem;color:var(--pink);transition:transform .3s;flex:none}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 24px 22px;color:var(--muted)}
+details b{color:#fff}
+/* ---------- final CTA ---------- */
+.cta{text-align:center;padding:110px 5vw}
+.cta img{width:130px;height:130px;border-radius:28%;box-shadow:0 24px 60px rgba(123,47,247,.55);margin-bottom:28px;animation:floaty 5s ease-in-out infinite}
+footer{border-top:1px solid var(--border);padding:38px 5vw;text-align:center;color:var(--muted);background:rgba(10,6,24,.6);backdrop-filter:blur(14px)}
+footer a{color:var(--blue);text-decoration:none;font-weight:600}
+footer .dev{font-weight:700;color:#fff;margin-bottom:6px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="aurora"><div class="blob pink"></div><div class="blob purple"></div><div class="blob blue"></div></div>
+<div class="grain"></div>
+
+<nav>
+  <a class="brand en" href="#" style="text-decoration:none;color:inherit"><img src="logo.png" alt="Shuvo Voice logo">Shuvo&nbsp;<span class="grad">Voice</span></a>
+  <div class="nav-links">
+    <a href="#features">Feature</a>
+    <a href="#showcase">App</a>
+    <a href="#install">Install</a>
+    <a href="#faq">FAQ</a>
+    <a class="btn small" href="https://github.com/shuvo524/shuvo-voice/releases/latest/download/ShuvoVoice.apk">⬇ Download</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="logo-wrap" id="logoWrap"><img src="logo.png" alt="Shuvo Voice — cute microphone mascot logo"></div>
+  <div class="badge"><span class="dot"></span> সম্পূর্ণ ফ্রি · Login লাগবে না · Key লাগবে না</div>
+  <h1 class="en">Shuvo <span class="grad">Voice</span></h1>
+  <p class="tagline">বন্ধুদের <b>voice prank</b> করার সবচেয়ে মজার app! Free Fire, Messenger, WhatsApp আর imo — সব জায়গায় বদলানো গলায় কথা বলো, মজার sound বাজাও, আর সবাইকে চমকে দাও। 😛🎙️</p>
+  <div class="wave" aria-hidden="true"></div>
+  <a class="btn big" href="https://github.com/shuvo524/shuvo-voice/releases/latest/download/ShuvoVoice.apk">⬇&nbsp; Download APK — Free</a>
+  <p class="hero-note">সবসময় <b>সর্বশেষ version</b> download হবে · Android 8.0+ · মাত্র কয়েক MB</p>
+</header>
+
+<div class="stats reveal">
+  <div class="stat"><div class="num en">4</div><div class="lbl">App Section<br>FF · Messenger · WA · imo</div></div>
+  <div class="stat"><div class="num en">15+</div><div class="lbl">Voice Effect<br>Robot · Demon · Ghost…</div></div>
+  <div class="stat"><div class="num en">100%</div><div class="lbl">Free &amp; Offline<br>কোনো login/key নেই</div></div>
+  <div class="stat"><div class="num en">1-Tap</div><div class="lbl">In-App Update<br>App থেকেই নতুন version</div></div>
+</div>
+
+<section id="features">
+  <p class="sec-tag en">Features</p>
+  <h2>যা যা <span class="grad">পাবে</span> এই app-এ</h2>
+  <p class="sec-sub">একটা app-এই voice prank-এর সবকিছু — আলাদা আলাদা app-এর জন্য আলাদা section, real-time voice বদল, আর নিজের sound-এর library।</p>
+  <div class="grid">
+    <div class="card reveal"><div class="icon">🎮</div><h3>প্রতিটা App-এর আলাদা Section</h3><p>Free Fire, Messenger, WhatsApp আর imo — প্রতিটার জন্য আলাদা section। Voice note বানিয়ে সরাসরি ওই app-এ পাঠিয়ে দাও।</p></div>
+    <div class="card reveal"><div class="icon">🎙️</div><h3>Real-Time Voice Changer</h3><p>কথা বললেই সঙ্গে সঙ্গে গলা বদলে যাবে — Robot, Demon, Alien, Ghost, Girl, Megaphone-সহ অনেক preset effect।</p></div>
+    <div class="card reveal"><div class="icon">🎛️</div><h3>Voice Lab</h3><p>Pitch, Echo, Distortion, Robot আর Gain slider ঘুরিয়ে নিজের পছন্দের voice বানাও, custom preset save করে রাখো।</p></div>
+    <div class="card reveal"><div class="icon">🎵</div><h3>আমার অডিও Library</h3><p>ফোনের নিজের audio import করে রাখো। Call বা game চলার সময় এক tap-এ play করলেই sound-টা সবাই শুনতে পাবে।</p></div>
+    <div class="card reveal"><div class="icon">🔊</div><h3>Soundboard</h3><p>Air horn, siren, drum roll-এর মতো মজার sound effect এক tap-এই — prank-এর মুহূর্তে ঠিক সময়ে বাজাও।</p></div>
+    <div class="card reveal"><div class="icon">🫧</div><h3>Floating Bubble</h3><p>Game বা call-এর ওপরে ছোট্ট bubble ভেসে থাকবে। App না খুলেই যেকোনো মুহূর্তে voice card আর sound play করো।</p></div>
+    <div class="card reveal"><div class="icon">⌨️</div><h3>Type &amp; Send</h3><p>লিখে দিলেই voice হয়ে বাজবে। Bangla phrase card-ও আছে — tap করলেই মজার লাইন শোনা যাবে।</p></div>
+    <div class="card reveal"><div class="icon">🔄</div><h3>App থেকেই Update</h3><p>নতুন version এলে app নিজেই জানিয়ে দেবে। App-এর ভেতর থেকেই এক tap-এ update — আবার download খুঁজতে হবে না।</p></div>
+    <div class="card reveal"><div class="icon">📴</div><h3>Offline · No Login</h3><p>Internet ছাড়াই চলবে। কোনো account, access key, coupon বা credit — কিছুই লাগবে না। Install করলেই শুরু।</p></div>
+  </div>
+</section>
+
+<section id="showcase">
+  <p class="sec-tag en">Inside the App</p>
+  <h2>দেখতে এমন <span class="grad">premium</span></h2>
+  <p class="sec-sub">Logo-র pink-purple-blue gradient theme-এ পুরো app — glass card, ঝলমলে button, আর cute mic mascot সব জায়গায়।</p>
+  <div class="phones">
+    <div class="reveal"><div class="phone"><div class="screen">
+      <div class="scr-head"><img src="logo.png" alt=""><div><b class="en">Shuvo Voice</b><small>আজ কাকে prank করবে? 😛</small></div></div>
+      <div class="chip-row">
+        <div class="chip">🎮 Free Fire<small>Game voice prank</small></div>
+        <div class="chip">💬 Messenger<small>Voice note পাঠাও</small></div>
+        <div class="chip">🟢 WhatsApp<small>Voice note পাঠাও</small></div>
+        <div class="chip">📞 imo<small>Call-এ মজা করো</small></div>
+      </div>
+      <div class="mic-btn">🎙️</div>
+      <p style="text-align:center;font-weight:700;font-size:.9rem">Live Voice Mode</p>
+      <div class="mini-wave"></div>
+    </div></div><p class="phone-cap">Home Screen</p></div>
+
+    <div class="reveal"><div class="phone"><div class="screen">
+      <div class="scr-head"><img src="logo.png" alt=""><div><b>Live Voice Changer</b><small>কথা বলো, গলা বদলে যাবে</small></div></div>
+      <div class="mic-btn">🤖</div>
+      <div class="fx-grid">
+        <div class="fx on">Robot</div><div class="fx">Demon</div><div class="fx">Ghost</div>
+        <div class="fx">Alien</div><div class="fx">Girl</div><div class="fx">Megaphone</div>
+      </div>
+      <div class="mini-wave"></div>
+    </div></div><p class="phone-cap">Real-Time Effect</p></div>
+
+    <div class="reveal"><div class="phone"><div class="screen">
+      <div class="scr-head"><img src="logo.png" alt=""><div><b>আমার অডিও</b><small>নিজের sound library</small></div></div>
+      <div class="audio-row"><div class="play">▶</div><div><b>funny-laugh.mp3</b><small>0:04 · ⭐ Favorite</small></div></div>
+      <div class="audio-row"><div class="play">▶</div><div><b>air-horn.mp3</b><small>0:02</small></div></div>
+      <div class="audio-row"><div class="play">▶</div><div><b>my-voice-note.m4a</b><small>0:11</small></div></div>
+      <div class="audio-row"><div class="play">▶</div><div><b>drum-roll.mp3</b><small>0:03</small></div></div>
+      <div class="mini-wave"></div>
+    </div></div><p class="phone-cap">My Audio Library</p></div>
+  </div>
+</section>
+
+<section id="install">
+  <p class="sec-tag en">How to Install</p>
+  <h2>মাত্র <span class="grad">3 ধাপে</span> install</h2>
+  <p class="sec-sub">Play Store ছাড়াই সরাসরি APK install করা যাবে — এক মিনিটেরও কম সময় লাগবে।</p>
+  <div class="steps">
+    <div class="step reveal"><div class="n en">1</div><h3>Download করো</h3><p>উপরের <b>Download APK</b> button-এ tap করলেই সর্বশেষ version-এর APK download হয়ে যাবে।</p></div>
+    <div class="step reveal"><div class="n en">2</div><h3>Install করো</h3><p>Download হওয়া file-টায় tap করো। Android permission চাইলে <b>“Allow” / “Install anyway”</b> দিয়ে দাও — এটা browser থেকে install করার স্বাভাবিক নিয়ম।</p></div>
+    <div class="step reveal"><div class="n en">3</div><h3>Prank শুরু! 😛</h3><p>App খুলে mic আর overlay permission দিয়ে দাও, পছন্দের effect বেছে নাও — ব্যস, মজা শুরু!</p></div>
+  </div>
+</section>
+
+<section>
+  <div class="update-banner reveal">
+    <h2>🔄 Update নিয়ে <span class="grad">চিন্তা নেই</span></h2>
+    <p>একবার install করলেই হবে। নতুন version এলে <b>app নিজেই জানিয়ে দেবে</b>, আর app-এর ভেতর থেকেই <b>এক tap-এ update</b> হয়ে যাবে — তোমার save করা audio আর preset সব ঠিকঠাক থাকবে। এই website-এর download button-ও সবসময় <b>সর্বশেষ version</b>-ই দেবে।</p>
+  </div>
+</section>
+
+<section id="faq">
+  <p class="sec-tag en">FAQ</p>
+  <h2>সাধারণ <span class="grad">প্রশ্ন</span></h2>
+  <p class="sec-sub">যা জানতে চাও, সব উত্তর এখানে।</p>
+  <div class="faq">
+    <details class="reveal"><summary>App-টা কি সত্যিই ফ্রি?</summary><p>হ্যাঁ, <b>সম্পূর্ণ ফ্রি</b>। কোনো login, access key, coupon বা credit লাগবে না। সব feature সবার জন্য খোলা।</p></details>
+    <details class="reveal"><summary>Voice-টা অন্যরা শুনবে কীভাবে?</summary><p>App-টা <b>speaker mode</b>-এ কাজ করে — বদলানো voice বা sound ফোনের speaker-এ বাজে, আর game/call-এর mic সেটা ধরে নেয়। তাই প্রায় সব Android ফোনেই এটা কাজ করে, root লাগে না। ভালো result-এর জন্য speaker volume বাড়িয়ে রাখো, আর echo কমাতে push-to-talk ব্যবহার করো।</p></details>
+    <details class="reveal"><summary>কোন Android version লাগবে?</summary><p><b>Android 8.0</b> বা তার উপরের যেকোনো version হলেই চলবে। App-টা হালকা, পুরনো ফোনেও smooth চলার মতো করে বানানো।</p></details>
+    <details class="reveal"><summary>Internet লাগবে কি?</summary><p>না, app-এর সব feature <b>offline</b>-এই চলে। শুধু নতুন update check করার সময় internet লাগবে।</p></details>
+    <details class="reveal"><summary>Update কীভাবে পাবো?</summary><p>নতুন version এলে app খুললেই popup আসবে। <b>“Update করো”</b> চাপলেই app-এর ভেতরে download হয়ে install হয়ে যাবে। প্রথমবার Android একবার install permission চাইতে পারে — একবার allow করলেই এরপর আর লাগবে না।</p></details>
+    <details class="reveal"><summary>আমার নিজের audio ব্যবহার করা যাবে?</summary><p>অবশ্যই! <b>“আমার অডিও”</b> library-তে ফোনের যেকোনো audio import করে রাখতে পারবে। Call বা game চলার সময় floating bubble থেকে এক tap-এ play করলেই সবাই শুনতে পাবে, আবার voice note হিসেবে Messenger/WhatsApp/imo-তেও পাঠাতে পারবে।</p></details>
+  </div>
+</section>
+
+<div class="cta reveal">
+  <img src="logo.png" alt="Shuvo Voice logo">
+  <h2>তাহলে আর দেরি কেন?<br><span class="grad">Prank শুরু হোক!</span> 😛</h2>
+  <p class="sec-sub">ফ্রি download করো, বন্ধুদের চমকে দাও।</p>
+  <a class="btn big" href="https://github.com/shuvo524/shuvo-voice/releases/latest/download/ShuvoVoice.apk">⬇&nbsp; Download Shuvo Voice</a>
+  <p class="hero-note">Android 8.0+ · সম্পূর্ণ ফ্রি · Login ছাড়াই</p>
+</div>
+
+<footer>
+  <p class="dev en">Developed by Shuvo Das</p>
+  <p>Shuvo Voice — মজার জন্য বানানো, ভালোবাসা দিয়ে ❤️<br>
+  <a href="https://github.com/shuvo524/shuvo-voice">GitHub-এ দেখো</a> · <a href="https://github.com/shuvo524/shuvo-voice/releases">সব version</a></p>
+</footer>
+
+<script>document.documentElement.classList.add('js');
+// animated wave bars
+document.querySelectorAll('.wave,.mini-wave').forEach(w=>{
+  const n=w.classList.contains('wave')?26:18;
+  for(let i=0;i<n;i++){const s=document.createElement('span');
+    s.style.animationDelay=(i*0.07)+'s';
+    s.style.animationDuration=(0.85+Math.random()*0.6)+'s';
+    w.appendChild(s);}
+});
+// scroll reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+// card glow follows cursor
+document.querySelectorAll('.card').forEach(c=>c.addEventListener('pointermove',e=>{
+  const r=c.getBoundingClientRect();
+  c.style.setProperty('--mx',((e.clientX-r.left)/r.width*100)+'%');
+  c.style.setProperty('--my',((e.clientY-r.top)/r.height*100)+'%');
+}));
+// logo tilt
+const lw=document.getElementById('logoWrap');
+if(matchMedia('(pointer:fine)').matches){
+  addEventListener('pointermove',e=>{
+    const x=(e.clientX/innerWidth-.5)*14, y=(e.clientY/innerHeight-.5)*-10;
+    lw.style.transform=`perspective(700px) rotateY(${x}deg) rotateX(${y}deg)`;
+  });
+}
+</script>
+</body>
+</html>
