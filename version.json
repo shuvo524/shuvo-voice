@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "2.2",
-  "apkUrl": "https://github.com/shuvo524/shuvo-voice/releases/download/v2.2/ShuvoVoice.apk",
-  "notes": "🧬 AI Clone Voice + 👧 মেয়ে গলা: নিজের free API key (ElevenLabs/Cartesia) যোগ করে realistic voice, কথা বলে মেয়ে গলায় বদলানো, bubble countdown, নতুন chat phrase আর sound effect, অনেক bug fix। Clone voice-এ internet লাগবে।",
-  "sizeBytes": 481067
+  "versionCode": 11,
+  "versionName": "3.5",
+  "apkUrl": "https://github.com/shuvo524/shuvo-voice/releases/download/v3.5/ShuvoVoice.apk",
+  "notes": "v3.5: Sound bajano jay na fix (sob format auto-convert), effect quality overhaul, sudhu best premium preset, real CC0 funny sound, sohoj 3-action home screen.",
+  "sizeBytes": 756410
 }
